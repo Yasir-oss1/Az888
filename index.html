@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AZ888 🎖️ - Nền Tảng Giải Trí Trực Tuyến Hiện Đại</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Calibri, sans-serif;
+            color: #333;
+            background: linear-gradient(135deg, #f0f9f0 0%, #e8f5e9 100%);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+            color: white;
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 3%;
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .logo span {
+            font-size: 1.8rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+        }
+
+        .nav-links a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .cta-btn {
+            background: #fff;
+            color: #27ae60;
+            font-weight: bold;
+            padding: 0.8rem 1.8rem;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-btn:hover {
+            background: #f0f9f0;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #27ae60 0%, #1e8449 100%);
+            color: white;
+            padding: 5rem 3% 4rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -5%;
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            margin-bottom: 1.5rem;
+            font-weight: bold;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            animation: slideDown 0.8s ease;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+            line-height: 1.8;
+            animation: slideUp 0.8s ease 0.2s both;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 3%;
+        }
+
+        section {
+            padding: 4rem 3%;
+            margin: 2rem 0;
+        }
+
+        .features {
+            background: white;
+            margin: 3rem 0;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(39, 174, 96, 0.1);
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            color: #27ae60;
+            margin-bottom: 2.5rem;
+            text-align: center;
+            font-weight: bold;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #27ae60, #16a085);
+            border-radius: 2px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            padding: 2rem;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #f0f9f0 0%, #e8f5e9 100%);
+            padding: 2.5rem;
+            border-radius: 10px;
+            border-left: 5px solid #27ae60;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(39, 174, 96, 0.08);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 32px rgba(39, 174, 96, 0.2);
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+        }
+
+        .feature-card h3 {
+            color: #229954;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            font-weight: bold;
+        }
+
+        .feature-card p {
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        .about-section {
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            padding: 3.5rem;
+            border-radius: 12px;
+            margin: 3rem 0;
+        }
+
+        .about-section h2 {
+            color: #27ae60;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-section p {
+            color: #333;
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .links-section {
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            margin: 3rem 0;
+            text-align: center;
+            box-shadow: 0 8px 24px rgba(39, 174, 96, 0.1);
+        }
+
+        .links-section h3 {
+            color: #27ae60;
+            font-size: 1.6rem;
+            margin-bottom: 2rem;
+        }
+
+        .link-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .link-btn {
+            background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+            color: white;
+            padding: 1.2rem 2.5rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+            box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+        }
+
+        .link-btn:hover {
+            background: linear-gradient(135deg, #229954 0%, #1e8449 100%);
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(39, 174, 96, 0.4);
+        }
+
+        footer {
+            background: #1e3c30;
+            color: white;
+            text-align: center;
+            padding: 2.5rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        footer a {
+            color: #27ae60;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+            color: #2ecc71;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                gap: 1rem;
+                font-size: 0.85rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 1.6rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .link-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .link-btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header>
+        <nav>
+            <div class="logo">AZ888 <span>🎖️</span></div>
+            <ul class="nav-links">
+                <li><a href="#features">Tính Năng</a></li>
+                <li><a href="#about">Về Chúng Tôi</a></li>
+                <li><a href="#links">Liên Kết</a></li>
+                <li><a href="#contact">Liên Hệ</a></li>
+            </ul>
+            <a href="https://az888-hcm.com/" class="cta-btn">Az888</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>AZ888 🎖️ Nền Tảng Giải Trí Trực Tuyến Hiện Đại</h1>
+            <p>Trong bối cảnh công nghệ phát triển mạnh mẽ năm 2026, AZ888 nhà cái trở thành một trong những nền tảng giải trí trực tuyến được nhiều người quan tâm. Với thiết kế hiện đại và định hướng trải nghiệm người dùng, AZ888 nhà cái mang đến không gian giải trí tiện lợi, phù hợp với nhiều đối tượng khác nhau. Người dùng có thể dễ dàng truy cập và khám phá nội dung chỉ với vài thao tác cơ bản.</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <div class="container">
+        <section class="features" id="features">
+            <h2 class="section-title">Những Tính Năng Nổi Bật</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>💻 Thiết Kế Tối Ưu Trên Mọi Thiết Bị</h3>
+                    <p>AZ888 được xây dựng với giao diện thân thiện, tương thích tốt trên cả điện thoại và máy tính. Điều này giúp người dùng linh hoạt trải nghiệm ở bất kỳ đâu, bất kỳ thời điểm nào. Các danh mục được phân chia rõ ràng, hỗ trợ tìm kiếm nhanh chóng và tiết kiệm thời gian.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🔄 Nội Dung Luôn Được Làm Mới</h3>
+                    <p>Điểm nổi bật của AZ888 là khả năng cập nhật nội dung liên tục. Người dùng luôn có cơ hội khám phá những trải nghiệm mới, không bị nhàm chán khi sử dụng lâu dài. Sự đa dạng trong nội dung giúp nền tảng đáp ứng tốt nhiều nhu cầu giải trí khác nhau.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>⚡ Công Nghệ Ổn Định Và Hiệu Quả</h3>
+                    <p>AZ888 áp dụng các công nghệ tiên tiến nhằm đảm bảo tốc độ truy cập nhanh và hệ thống hoạt động ổn định. Điều này giúp hạn chế gián đoạn và nâng cao trải nghiệm tổng thể cho người dùng. Đây cũng là yếu tố giúp nền tảng tạo được sự tin cậy trên thị trường.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <h2>AZ888 🎖️ Trải Nghiệm Giải Trí Linh Hoạt 2026</h2>
+            <p>AZ888 là nền tảng giải trí trực tuyến được xây dựng theo xu hướng hiện đại, mang đến trải nghiệm linh hoạt cho người dùng trong năm 2026. Với sự phát triển không ngừng, nền tảng này đáp ứng nhu cầu giải trí đa dạng, từ cơ bản đến nâng cao. Người dùng có thể dễ dàng tham gia và khám phá nhiều nội dung hấp dẫn.</p>
+            
+            <h3 style="color: #27ae60; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.3rem;">Giao Diện Trực Quan, Dễ Tiếp Cận</h3>
+            <p>Ngay khi truy cập AZ888, người dùng sẽ cảm nhận được sự đơn giản và tiện lợi trong thiết kế. Các tính năng được bố trí khoa học, giúp mọi thao tác trở nên nhanh chóng. Điều này đặc biệt phù hợp với cả người mới bắt đầu lẫn người đã có kinh nghiệm.</p>
+
+            <h3 style="color: #27ae60; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.3rem;">Kho Nội Dung Đa Dạng</h3>
+            <p>AZ888 mang đến nhiều lựa chọn giải trí khác nhau, từ các hoạt động nhẹ nhàng đến nội dung tương tác cao. Việc cập nhật nội dung thường xuyên giúp nền tảng luôn giữ được sự hấp dẫn và thu hút người dùng quay lại trải nghiệm.</p>
+
+            <h3 style="color: #27ae60; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.3rem;">Bảo Mật Và Ổn Định</h3>
+            <p>Nền tảng chú trọng đến việc bảo vệ thông tin người dùng thông qua các công nghệ bảo mật hiện đại. Đồng thời, hệ thống được tối ưu để đảm bảo hoạt động ổn định, mang lại cảm giác yên tâm trong suốt quá trình sử dụng.</p>
+        </section>
+
+        <!-- Links Section -->
+        <section class="links-section" id="links">
+            <h3>Kết Nối Với AZ888</h3>
+            <p style="color: #666; margin-bottom: 2rem; font-size: 1rem;">Truy cập nền tảng giải trí của chúng tôi qua các đường dẫn chính thức</p>
+            <div class="link-buttons">
+                <a href="https://az888-hcm.com/" class="link-btn" target="_blank">🌐AZ888</a>
+                <a href="https://az888.wang/" class="link-btn" target="_blank">🌐 AZ888.WANG</a>
+            </div>
+        </section>
+
+        <!-- Conclusion -->
+        <section style="background: white; padding: 3rem; border-radius: 12px; margin: 3rem 0; box-shadow: 0 8px 24px rgba(39, 174, 96, 0.1);">
+            <h2 style="color: #27ae60; font-size: 1.8rem; margin-bottom: 1.5rem;">Kết Luận</h2>
+            <p style="font-size: 1.05rem; color: #555; line-height: 1.8;">
+                Với sự đầu tư bài bản về giao diện, nội dung và công nghệ, AZ888 đang dần khẳng định vị thế trong lĩnh vực giải trí trực tuyến. Đây là lựa chọn phù hợp cho những ai tìm kiếm trải nghiệm hiện đại, tiện lợi và ổn định. 
+            </p>
+            <p style="font-size: 1.05rem; color: #555; line-height: 1.8; margin-top: 1rem;">
+                AZ888 là một trong những lựa chọn đáng chú ý trong lĩnh vực giải trí trực tuyến năm 2026. Với giao diện thân thiện, nội dung phong phú và công nghệ tiên tiến, nền tảng này hứa hẹn tiếp tục phát triển và mang lại nhiều giá trị cho người dùng.
+            </p>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>&copy; 2026 AZ888 🎖️ | Nền Tảng Giải Trí Trực Tuyến Hiện Đại</p>
+        <p>Truy cập: <a href="https://az888-hcm.com/" target="_blank">az888-hcm.com</a> | <a href="https://az888.wang/" target="_blank">az888.wang</a></p>
+        <p>Địa chỉ: Hồ Chí Minh, Việt Nam | Năm 2026</p>
+    </footer>
+</body>
+</html>
